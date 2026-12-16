@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.21 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27 AS builder
 
 ARG VERSION
 ENV PKG github.com/resmoio/kubernetes-event-exporter/pkg
